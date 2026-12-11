@@ -1,0 +1,253 @@
+.sidenav {
+    width: 18rem;
+    position: relative;
+    /* background-image: url("../../../styles/img/sidenav.jpg"); */
+    background-color: #457fca;
+    background-size: cover;
+    position: fixed;
+    padding: 0;
+    height: 0;
+    z-index: 10;
+    right: 0;
+    top:3.5rem;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+.navbar-collapse.show .sidenav{height: 100%;}
+.sidenav .crown {
+    position: relative;
+    width: 100%;
+    height: 3rem;
+    /* background-image: url("../../../styles/img/crown.png"); */
+    margin: 0 auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.sidenav .bottomCrown {
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.sidenav ul li a:not(.dropdown-item){
+    color: #ededec;
+    text-decoration: none;
+    padding: 1rem 0.5rem 1rem 4rem;
+    display: block;
+    position: relative;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-position: 15px center;
+    font-family: "IowanOldStyleBT-Roman";
+    font-size: 1rem;
+}
+
+.sidenav ul li a:before {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 100%;
+    left: 0;
+    top: -100%;
+    background: #f9c119;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidenav ul li a:hover,
+.sidenav ul li a.active {
+    color: #f9c119;
+}
+
+.sidenav ul li .dropdown-toggle:before, .sidenav .dropdown-item:before{display: none;}
+.sidenav ul li a:hover::before,
+.sidenav ul li a.active::before {
+    top: 0;
+
+}
+
+.sidenav ul li.home a {
+    background-image: url("../../../styles/img/icons/NewHome.png");
+}
+
+.sidenav ul li.tags a {
+    background-image: url("../../../styles/img/icons/reportIcon.png");
+}
+
+.sidenav ul li.booking a {
+    background-image: url("../../../styles/img/icons/booking.png");
+}
+
+.sidenav ul li.editBooking a {
+    background-image: url("../../../styles/img/icons/edit-booking.png");
+}
+
+.sidenav ul li.housekeeping a {
+    background-image: url("../../../styles/img/icons/edit-booking.png");
+}
+
+.sidenav ul li.rooms a {
+    background-image: url("../../../styles/img/icons/rooms.png");
+}
+
+.sidenav ul li.calendar a {
+    background-image: url("../../../styles/img/icons/calendar.png");
+}
+
+.sidenav ul li.check-out a {
+    background-image: url("../../../styles/img/icons/check-out.png");
+}
+
+.sidenav ul li.publicwebsite a {
+    background-image: url("../../../styles/img/icons/receipt.png");
+}
+
+.sidenav ul li.onetimeniyaz a {
+    background-image: url("../../../styles/img/icons/one-time-niyaz.png");
+}
+
+.sidenav ul li.chalisa a {
+    background-image: url("../../../styles/img/icons/chalisa.png");
+}
+
+.sidenav ul li.khidmat a {
+    background-image: url("../../../styles/img/icons/khidmat.png");
+}
+
+.sidenav ul li.onlinestatus a {
+    background-image: url("../../../styles/img/icons/onlinestatus.png");
+}
+
+.sidenav ul li.ticketsupport a {
+    background-image: url("../../../styles/img/icons/ticket.png");
+}
+
+.sidenav ul li.tutorials a {
+    background-image: url("../../../styles/img/icons/tutorial.png");
+}
+
+.sidenav ul li.faiz a {
+    background-image: url("../../../styles/img/icons/one-time-niyaz.png");
+}
+
+.sidenav ul li.mannat a {
+    background-image: url("../../../styles/img/icons/mannat.png");
+}
+
+.sidenav ul li.service a {
+    background-image: url("../../../styles/img/icons/service.png");
+}
+
+.sidenav ul li.travelhistory a {
+    background-image: url("../../../styles/img/icons/travel-history.png");
+}
+
+.sidenav ul li.viewFeedback a {
+    background-image: url("../../../styles/img/icons/view-feedback.png");
+}
+
+.sidenav ul li.tools a {
+    background-image: url("../../../styles/img/icons/tools.png");
+}
+
+.sidenav ul li.reports a {
+    background-image: url("../../../styles/img/icons/NewReportsicon.png");
+}
+.sidenav ul li.khidmatguzar a {
+    background-image: url("../../../styles/img/icons/NewKhidmatGuzar.png");
+}
+.sidenav ul li.admin a {
+    background-image: url("../../../styles/img/icons/NewAdmin.png");
+}
+.sidenav ul li.manageusers a {
+    background-image: url("../../../styles/img/icons/NewUsericon.png");
+}
+.sidenav ul li.uploadsignatures a {
+    background-image: url("../../../styles/img/icons/NewUpload.png");
+}
+.navContent {
+    width: 100%;
+    position: relative;
+    max-height: 80vh;
+
+}
+.tippy-content{padding: 3px 3px;}
+
+
+
+.sidenav ul li.home a,
+.sidenav ul li.khidmatguzar a,
+.sidenav ul li.reports a,
+.sidenav ul li.admin a,
+.sidenav ul li.manageusers a,
+.sidenav ul li.uploadsignatures a {
+    background-image: none;
+    padding-left: 3.5rem;
+}
+
+/* Render icons in white at a consistent size */
+.sidenav ul li.home a::after,
+.sidenav ul li.khidmatguzar a::after,
+.sidenav ul li.reports a::after,
+.sidenav ul li.admin a::after,
+.sidenav ul li.manageusers a::after,
+.sidenav ul li.uploadsignatures a::after {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+
+    background-color: #ffffff;
+
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    pointer-events: none;
+}
+
+.sidenav ul li.home a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewHome.png");
+    mask-image: url("../../../styles/img/icons/NewHome.png");
+}
+
+.sidenav ul li.khidmatguzar a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewKhidmatGuzar.png");
+    mask-image: url("../../../styles/img/icons/NewKhidmatGuzar.png");
+}
+
+.sidenav ul li.reports a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewReportsicon.png");
+    mask-image: url("../../../styles/img/icons/NewReportsicon.png");
+}
+
+.sidenav ul li.admin a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewAdmin.png");
+    mask-image: url("../../../styles/img/icons/NewAdmin.png");
+}
+
+.sidenav ul li.manageusers a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewUsericon.png");
+    mask-image: url("../../../styles/img/icons/NewUsericon.png");
+}
+
+.sidenav ul li.uploadsignatures a::after {
+    -webkit-mask-image: url("../../../styles/img/icons/NewUpload.png");
+    mask-image: url("../../../styles/img/icons/NewUpload.png");
+}

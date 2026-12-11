@@ -1,0 +1,4 @@
+.dashboardMinHgt {
+    min-height: 400px;   
+    height: calc(100vh - 12rem);
+}

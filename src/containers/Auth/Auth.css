@@ -1,0 +1,258 @@
+/* ================= PAGE ================= */
+/* .loginPage {
+  min-height: 100vh;
+  
+  background: #f1eecb;
+  color: #1f2937;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+} */
+.loginPage {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  background: #d4d2b4;
+  color: #1f2937;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+  margin-top: -40px;
+}
+
+.loginCenter {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100%;
+  padding: 8vh 16px 24px;   /* first value = distance from top */
+}
+/* .loginPage *,
+.loginPage *::before,
+.loginPage *::after {
+  box-sizing: border-box;
+} */
+
+.loginInner,
+.loginRow {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.loginCol {
+  width: 100%;
+  max-width: 600px;
+}
+
+
+
+
+
+/* ================= CARD ================= */
+.loginPage .wrapper {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 2px;
+  outline: 1px solid #9ca3af;
+  outline-offset: 6px;
+  padding: 43px 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ================= TITLE ================= */
+.loginPage .wrapper > div:first-child > div {
+  display: flex;
+  justify-content: center;
+  font-size: 1.4rem !important;
+  line-height: 1.3;
+  text-align: center;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+/* ================= FORM ================= */
+.loginPage .formWrapper {
+  position: relative;
+}
+
+.loginPage .form-group {
+  margin-bottom: 20px;
+}
+
+.loginPage .formWrapper label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+/* ================= INPUTS ================= */
+.loginPage .form-control {
+  display: block;
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 1rem;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.15s;
+}
+
+/* no blue glow */
+.loginPage .form-control:focus {
+  border-color: #ad8e6b;
+  outline: none;
+  box-shadow: none;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+/* icons */
+.loginPage .usrimg {
+  background-image: url("../../styles/img/userNameIcon.png");
+  background-repeat: no-repeat;
+  background-position: 12px center;
+  background-size: 18px;
+  padding-left: 45px;
+}
+
+.loginPage .pswdimg {
+  background-image: url("../../styles/img/pwdIcon.png");
+  background-repeat: no-repeat;
+  background-position: 12px center;
+  background-size: 18px;
+  padding-left: 45px;
+}
+
+/* invalid field (class added by your Input component) */
+.loginPage .Invalid,
+.loginPage .form-control.Invalid {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+/* ================= ERROR (top of screen) ================= */
+.loginPage .error {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: calc(100% - 32px);
+  max-width: 420px;
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  color: #ffffff;
+  background: #dc2626;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  animation: loginErrorIn 0.3s ease;
+}
+
+@keyframes loginErrorIn {
+  from { opacity: 0; transform: translate(-50%, -10px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* ================= REMEMBER ME ================= */
+.loginPage .form-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding-left: 0;
+}
+
+.loginPage .form-check-input {
+  position: static;
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  accent-color: #ad8e6b;
+  cursor: pointer;
+}
+
+.loginPage .form-check-label {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+/* ================= BUTTONS ================= */
+.loginPage .text-center {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.loginPage .btnlogin {
+  flex: 1;
+  height: 44px;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+  background: #ad8e6b;
+  border: 1px solid #ad8e6b;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.loginPage .btnlogin:hover {
+  background: #f4f6f8;
+  color: #ad8e6b;
+  border-color: #ad8e6b;
+}
+
+.loginPage .btnlogin:focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+/* Clear button */
+.loginPage .btn-bordered {
+  color: #1f2937;
+  background: transparent;
+  border: 1px solid #d1d5db;
+}
+
+.loginPage .btn-bordered:hover {
+  color: #ad8e6b;
+  background: #f4f6f8;
+  border-color: #ad8e6b;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .loginPage .wrapper {
+    padding: 24px 18px;
+    border-radius: 10px;
+    outline-offset: 3px;
+  }
+
+  .loginPage .wrapper > div:first-child > div {
+    font-size: 1.2rem !important;
+  }
+
+  .loginPage .form-control {
+    font-size: 16px; /* stops iOS zoom */
+  }
+}
+
+@media (max-width: 360px) {
+  .loginPage .text-center {
+    flex-direction: column;
+  }
+}

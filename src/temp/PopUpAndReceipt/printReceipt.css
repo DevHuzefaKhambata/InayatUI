@@ -1,0 +1,32 @@
+   .printReceipt *{
+    font-size: 11px;
+    
+}
+
+.printReceipt p{margin-bottom: 0.5rem;}
+.printReceipt td.quantity{
+   width:20px;max-width: 20px;
+    word-break: break-all;
+}
+.printReceipt td.description {
+    width:80px;max-width: 80px;
+}
+.printReceipt td.price {
+    width:60px;max-width: 60px;
+    word-break: break-all;
+}
+
+
+.printReceipt {
+    width: 155px;
+    max-width: 155px;
+}
+
+
+
+@media print {
+    .printReceipt .hidden-print,
+    .printReceipt .hidden-print * {
+        display: none !important;
+    }
+}

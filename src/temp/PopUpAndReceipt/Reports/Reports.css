@@ -1,0 +1,46 @@
+.reportPageContainer{
+    height: calc(100% - 3rem);
+}
+.reportFields{
+    border: 1px solid #d2c393;
+    box-shadow: 0px 0px 5px 0px rgba(170, 139, 43, 0.5);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.reportListTable tbody{
+max-height: 100%;
+height: 530px;
+}
+.statusPending{color: #da9000;}
+.statusReceived{color: #2e6c00;}
+.statusPartially{color: #049ed1;}
+
+/*Modal CSS*/
+.reportModal .modal-dialog{margin-top:8rem;}
+.reportModal .nameAndIts{
+margin-bottom: 3rem;
+}
+.reportModal .personalInfo .nameAndIts img{width:10rem;}
+.reportModal .personalInfo .nameAndIts .name{margin: 1rem 0 0;
+    color: #483704;}
+.reportModal .personalInfo .nameAndIts .itsNo{    margin: 0;
+    color: #957d0d;font-size: 1rem;}
+    .reportModal .borderLR{border-left:1px solid  #ccd0dd;border-right:1px solid  #ccd0dd;}
+    .reportModal .personalInfo{padding:0 1rem;}
+    .reportModal .personalInfo .d-flex{margin-bottom: 1rem;}
+    .reportModal .personalInfo h5{font-size: 1rem;color: #957d0d;margin: 0;}
+    .reportModal .personalInfo p{font-size: 1rem; color: #483704;margin: 0;}
+    .reportModal .userServiceInfo{padding:0 1rem;}
+    .reportModal .userServiceInfo .d-flex{margin-bottom: 1rem;}
+    .reportModal .userServiceInfo h5{font-size: 1rem;color: #957d0d;margin: 0;}
+    .reportModal .userServiceInfo p{font-size: 1rem; color: #483704;margin: 0;}
+    .reportModal .otherVisitorDetails{padding:0 1rem;}
+    .reportModal .otherVisitorDetails h5{color: #483704;}
+    .reportModal .otherVisitorDetails tbody{max-height: 100%;height:300px;}
+    .reportModal .otherVisitorDetails tr td img{width:2rem;}
+/*Modal CSS ends*/
+
+/*Thermal Printer*/
+/*Thermal Printer Ends*/

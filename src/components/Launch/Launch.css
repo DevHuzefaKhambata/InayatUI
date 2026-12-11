@@ -1,0 +1,35 @@
+
+
+        .launchPage h5{color:#957d0d;font-size: 1rem;text-align: center;}
+        .launchTiles{margin-top:2rem;}
+        .launchTiles a{
+            display: block;
+           
+            -webkit-transition: all 0.3s ease-in-out;
+            -moz-transition: all 0.3s ease-in-out;
+            -ms-transition: all 0.3s ease-in-out;
+            transition: all 0.3s ease-in-out;
+        border:2px solid transparent;border-radius:5px;height:100%;font-size:24px;line-height: 28px;}
+        .launchTiles a:hover{border:2px solid #d2c393;box-shadow: 0px 0px 8px 0px rgba(0,0,0,0.2);text-decoration: none;}
+        .launchTiles a span{display:block;color: #9c861d;margin-top:1.5rem;}
+
+        .mgsys{
+            background-image: url("../../styles/img/management-system.png");
+            background-position: center 32px;
+            background-repeat: no-repeat;
+            padding:6rem 3rem 2rem;
+        }
+        .mgsys:hover{
+            background-image: url("../../styles/img/management-system-hover.png");
+           
+        }
+        .hrsys{
+            background-image: url("../../styles/img/hr-services.png");
+            background-position: center 30px;
+            background-repeat: no-repeat;
+            padding:7rem 3rem 2rem;
+        }
+        .hrsys:hover{
+            background-image: url("../../styles/img/hr-services-hover.png");
+           
+        }

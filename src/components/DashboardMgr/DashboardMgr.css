@@ -1,0 +1,55 @@
+.dashboardMgrpage{
+    height:calc(100% - 3rem);
+}
+.dashboardMgrpage .wrapper{background-color: #f5f8fb;}
+.dashboardMgrpage .wrapper2{
+    background-color: #ffffff;
+    padding: 1rem;
+}
+.dashboardMgrpage h2, .dashboardMgrpage p{font-size: 1rem;}
+.dashboardMgrpage .table tr td{border-top:1px solid #d8e1e6;color: #483704;padding:0.2rem;white-space: normal;}
+/* .dashboardMgrpage .table tr td:last-child{text-align: right;}
+.dashboardMgrpage .table tr td:last-child span{color: #957d0d;} */
+.dashboardMgrpage .table thead th, .table td {
+    font-size: 1rem;
+    padding: 0.5rem 0.2rem;
+    vertical-align: middle;
+}
+.khidmatGuzarList{
+    max-height: 300px;
+}
+
+.assignRoleList {
+    max-height: 300px;
+}
+.nav-pills li{
+margin:0 1rem;
+}
+
+.nav-pills li .nav-link{
+color: #071f3d;
+border: 0;
+/* background-color: transparent; */
+background-color: #dcd9cf;
+border-radius: 2rem;
+padding: 0.3rem 1.5rem;
+outline: 0;
+}
+
+.nav-pills li .nav-link:hover {
+    background-color: #f9c119;
+    color: #071f3d;
+    border-radius: 2rem;
+}
+ .nav-pills li .nav-link.active{
+color: #f9c119;
+background-color: #071f3d;
+border-radius: 2rem;
+}
+.chartConatiner{
+    height: 27vh;
+   
+}
+.allChartWrapper{
+    height: calc(100% - 3rem);
+}

@@ -1,0 +1,556 @@
+
+
+.manage-user-page .datatable-doc-demo .p-paginator .p-paginator-current {
+    margin-left: auto;
+}
+
+.manage-user-page .datatable-doc-demo .p-progressbar {
+    height: 0.5rem;
+    background-color: #d8dadc;
+}
+
+.manage-user-page .datatable-doc-demo .p-progressbar .p-progressbar-value {
+    background-color: #607d8b;
+}
+
+.manage-user-page .datatable-doc-demo .p-datepicker {
+    min-width: 25rem;
+}
+
+.manage-user-page .datatable-doc-demo .p-datepicker td {
+    font-weight: 400;
+}
+
+.manage-user-page .datatable-doc-demo .p-datatable.p-datatable-customers .p-datatable-header {
+    padding: 0.5rem !important;
+    text-align: left;
+    font-size: 1.5rem;
+}
+
+.manage-user-page .datatable-doc-demo .p-datatable.p-datatable-customers .p-paginator {
+    padding: 1px !important;
+}
+
+.manage-user-page .datatable-doc-demo .p-datatable.p-datatable-customers .p-datatable-thead > tr > th {
+    text-align: left;
+}
+
+.manage-user-page .datatable-doc-demo .p-datatable.p-datatable-customers .p-dropdown-label:not(.p-placeholder) {
+    text-transform: uppercase;
+}
+
+.manage-user-page .datatable-doc-demo > .card {
+  box-sizing: border-box;
+  padding: 12px 16px; 
+}
+
+@media (max-width: 768px) {
+  .manage-user-page .datatable-doc-demo > .card {
+    padding: 10px 12px;
+  }
+}
+/* =========================================================
+   STATUS BADGES
+   ========================================================= */
+
+.manage-user-page .statusyes {
+    background: #C8E6C9;
+    color: #256029;
+    border-radius: 2px;
+    padding: 0.25em 0.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.manage-user-page .statusno {
+    background: #FFCDD2;
+    color: #C63737;
+    border-radius: 2px;
+    padding: 0.25em 0.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================================================
+   NUMBER INPUT
+   ========================================================= */
+
+.manage-user-page input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.manage-user-page input[type="number"]::-webkit-outer-spin-button,
+.manage-user-page input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+/* =========================================================
+   PULSE ANIMATION
+   ========================================================= */
+
+@keyframes manage-user-pulse {
+    0% {
+        background-color: rgba(165, 165, 165, 0.1);
+    }
+
+    50% {
+        background-color: rgba(165, 165, 165, 0.3);
+    }
+
+    100% {
+        background-color: rgba(165, 165, 165, 0.1);
+    }
+}
+
+
+/* =========================================================
+   CUSTOMER BADGES
+   ========================================================= */
+
+.manage-user-page .customer-badge {
+    border-radius: 2px;
+    padding: 0.25em 0.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.manage-user-page .customer-badge.status-qualified {
+    background-color: #C8E6C9;
+    color: #256029;
+}
+
+.manage-user-page .customer-badge.status-unqualified {
+    background-color: #FFCDD2;
+    color: #C63737;
+}
+
+.manage-user-page .customer-badge.status-negotiation {
+    background-color: #FEEDAF;
+    color: #8A5340;
+}
+
+.manage-user-page .customer-badge.status-new {
+    background-color: #B3E5FC;
+    color: #23547B;
+}
+
+.manage-user-page .customer-badge.status-renewal {
+    background-color: #ECCFFF;
+    color: #694382;
+}
+
+.manage-user-page .customer-badge.status-proposal {
+    background-color: #FFD8B2;
+    color: #805B36;
+}
+
+
+/* =========================================================
+   PRODUCT BADGES
+   ========================================================= */
+
+.manage-user-page .product-badge {
+    border-radius: 2px;
+    padding: 0.25em 0.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.manage-user-page .product-badge.status-instock {
+    background: #C8E6C9;
+    color: #256029;
+}
+
+.manage-user-page .product-badge.status-outofstock {
+    background: #FFCDD2;
+    color: #C63737;
+}
+
+.manage-user-page .product-badge.status-lowstock {
+    background: #FEEDAF;
+    color: #8A5340;
+}
+
+
+/* =========================================================
+   ORDER BADGES
+   ========================================================= */
+
+.manage-user-page .order-badge {
+    border-radius: 2px;
+    padding: 0.25em 0.5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.manage-user-page .order-badge.order-delivered {
+    background: #C8E6C9;
+    color: #256029;
+}
+
+.manage-user-page .order-badge.order-cancelled {
+    background: #FFCDD2;
+    color: #C63737;
+}
+
+.manage-user-page .order-badge.order-pending {
+    background: #FEEDAF;
+    color: #8A5340;
+}
+
+.manage-user-page .order-badge.order-returned {
+    background: #ECCFFF;
+    color: #694382;
+}
+
+
+/* =========================================================
+   IMAGE / MULTISELECT
+   ========================================================= */
+
+.manage-user-page .image-text {
+    vertical-align: middle;
+    margin-left: 0.5rem;
+}
+
+.manage-user-page .p-multiselect-representative-option {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.manage-user-page .p-multiselect-representative-option img {
+    vertical-align: middle;
+    width: 24px;
+}
+
+.manage-user-page .p-multiselect-representative-option span {
+    margin-top: 0.125rem;
+}
+
+
+/* =========================================================
+   COLUMN FILTER
+   ========================================================= */
+
+.manage-user-page .p-column-filter {
+    width: 100%;
+}
+
+
+/* =========================================================
+   COUNTRY / FLAGS
+   ========================================================= */
+
+.manage-user-page .country-item {
+    display: flex;
+    align-items: center;
+}
+
+.manage-user-page .country-item img.flag {
+    width: 18px;
+    margin-right: 0.5rem;
+}
+
+.manage-user-page .flag {
+    vertical-align: middle;
+}
+
+.manage-user-page span.flag {
+    width: 44px;
+    height: 30px;
+    display: inline-block;
+}
+
+.manage-user-page img.flag {
+    width: 30px;
+}
+
+
+/* =========================================================
+   MANAGE USER DATATABLE
+   ========================================================= */
+
+.manage-user-page .p-datatable .p-datatable-thead > tr > th {
+    padding: 0 1rem !important;
+}
+
+.manage-user-page .p-datatable .p-datatable-tbody > tr > td {
+    text-align: left;
+    border: solid #dee2e6;
+    border-width: 0 0 1px;
+    padding: 0.5rem 1rem !important;
+}
+
+
+/* =========================================================
+   COMMON
+   ========================================================= */
+
+.manage-user-page .pointer {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   MAIN PAGE CONTAINER
+   ========================================================= */
+
+.manage-user-page {
+    margin: 0 10px;
+    padding: 0;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #fdfeff;
+    border-radius: 2px;
+}
+
+
+/* =========================================================
+   MOBILE CARD LIST
+   ========================================================= */
+
+.manage-user-page .mobile-card-list {
+    display: grid;
+    gap: 14px;
+    padding: 12px 0;
+}
+
+.manage-user-page .mobile-data-card {
+    border: 1px solid #dde6ee;
+    border-radius: 18px;
+    padding: 16px;
+    background: linear-gradient(180deg, #ffffff, #f8fbfd);
+    box-shadow: 0 12px 24px rgba(18, 44, 68, 0.06);
+}
+
+.manage-user-page .mobile-card-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.manage-user-page .mobile-card-field span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6a7887;
+}
+
+.manage-user-page .mobile-card-field strong {
+    font-size: 15px;
+    color: #143d59;
+    word-break: break-word;
+}
+
+.manage-user-page .mobile-card-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.manage-user-page .mobile-card-actions .p-button {
+    flex: 1 1 auto;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .manage-user-page.middleContainer {
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    .manage-user-page h5.m-0.mb-2 {
+        text-align: center;
+        font-size: 16px;
+        font-weight: 700;
+        color: #143d59;
+        margin-bottom: 14px !important;
+    }
+
+    .manage-user-page .p-input-icon-left {
+        width: 100%;
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    .manage-user-page .p-input-icon-left .p-inputtext {
+        width: 100%;
+        border-radius: 10px;
+        padding: 10px 10px 10px 2.2rem;
+        font-size: 14px;
+    }
+
+    .manage-user-page .p-input-icon-left > i {
+        left: 0.85rem;
+    }
+
+    .manage-user-page h5.m-0.mb-2 + div {
+        display: flex;
+        gap: 10px;
+    }
+
+    .manage-user-page h5.m-0.mb-2 + div .p-button {
+        flex: 1 1 0;
+        justify-content: center;
+        border-radius: 10px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .manage-user-page h5.m-0.mb-2 + div {
+        margin-top: -6px;
+        justify-content: flex-end;
+    }
+
+    .manage-user-page h5.m-0.mb-2 + div .p-button {
+        flex: 0 1 auto;
+        min-width: 100px;
+    }
+}
+
+
+.pw-popup-box {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "title value"
+    "name  value";
+  column-gap: 14px;
+  row-gap: 2px;
+  align-items: center;
+  width: 94%;
+  max-width: 480px;
+  box-sizing: border-box;
+  padding: 14px 44px 18px 22px;
+  background: #ffffff;
+  border: 1px solid #e4e9ef;
+  border-radius: 999px;
+  box-shadow: 0 12px 32px rgba(22, 40, 61, 0.18);
+  overflow: hidden;
+  animation: pw-popup-in 0.3s ease;
+}
+
+.pw-popup-title {
+  grid-area: title;
+  align-self: end;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a97a5;
+}
+
+.pw-popup-name {
+  grid-area: name;
+  align-self: start;
+  font-size: 15px;
+  font-weight: 700;
+  color: #16283d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pw-popup-value {
+  grid-area: value;
+  padding: 8px 14px;
+  background: #f5f6ff;
+  border: none;
+  border-radius: 10px;
+  font-family: monospace;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #4f46e5;
+  white-space: nowrap;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pw-popup-x {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #f1f3f6;
+  border: none;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  color: #6a7887;
+  cursor: pointer;
+}
+.pw-popup-x:hover {
+  background: #e4e9ef;
+  color: #16283d;
+}
+
+.pw-popup-bar {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 6px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #a5b4fc);
+  transform-origin: left center;
+  animation: pw-popup-timer 5s linear forwards;
+}
+
+@keyframes pw-popup-in {
+  from { opacity: 0; transform: translate(-50%, -16px) scale(0.96); }
+  to   { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+
+@keyframes pw-popup-timer {
+  from { transform: scaleX(1); }
+  to   { transform: scaleX(0); }
+}
+
+@media (max-width: 480px) {
+  .pw-popup-box {
+    border-radius: 18px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "title"
+      "name"
+      "value";
+    row-gap: 6px;
+  }
+  .pw-popup-value {
+    max-width: none;
+    text-align: center;
+  }
+}

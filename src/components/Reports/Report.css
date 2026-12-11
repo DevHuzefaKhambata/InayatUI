@@ -1,0 +1,593 @@
+
+/* MAIN PAGE */
+
+.reports-page {
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+  color: #26374a;
+}
+
+.reports-card {
+  width: 100%;
+  border: 1px solid #e1e5eb;
+  border-radius: 8px;
+}
+
+.reports-card .p-card-body {
+  padding: 1rem;
+}
+
+.reports-card .p-card-content {
+  padding: 0;
+}
+
+/* TOOLBAR */
+
+.reports-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.8rem;
+  background: #f7f9fb;
+  border: 1px solid #e0e5eb;
+  border-radius: 7px;
+  margin-bottom: 1.2rem;
+}
+
+.report-toolbar-left,
+.report-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.report-toolbar-left h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #20354f;
+}
+
+.report-toolbar-summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.report-toolbar-summary strong {
+  color: #315da8;
+}
+
+.report-toolbar-right {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.report-toolbar-right .p-calendar,
+.report-toolbar-right .p-dropdown {
+  width: 13rem;
+}
+
+.report-search input {
+  width: 12rem;
+}
+.p-input-icon-left > .p-inputtext{
+  padding-left: 1rem ;
+}
+/* SUMMARY CARDS */
+
+.report-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.report-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.1rem;
+  border: 1px solid #e1e7ef;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.report-summary-card span {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.report-summary-card strong {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #243b58;
+}
+
+
+/* TABLE ACTIONS */
+
+.report-table-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* MAIN MAZAR TABLE */
+
+.reports-main-table {
+  width: 100%;
+}
+
+.reports-main-table .p-datatable-wrapper {
+  overflow-x: auto;
+}
+
+.reports-main-table .p-datatable-thead > tr > th {
+  background: #f5f7fa;
+  color: #26374a;
+  font-weight: 700;
+  padding: 0.9rem;
+  white-space: nowrap;
+}
+
+.reports-main-table .p-datatable-tbody > tr > td {
+  padding: 0.9rem;
+  vertical-align: middle;
+}
+
+.reports-main-table .p-datatable-tbody > tr:hover {
+  background: #f4f8fd;
+}
+
+/* EXPANDED PROJECT SECTION */
+
+.report-project-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 0.7rem 0.5rem 0.7rem 1rem;
+  background: #f7f9fc;
+}
+
+.report-project-card {
+  border: 1px solid #dce4ee;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.report-project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  cursor: pointer;
+  background: #ffffff;
+  transition: background 0.2s ease;
+}
+
+.report-project-header:hover {
+  background: #f0f5fb;
+}
+
+.report-project-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 180px;
+}
+
+.report-project-heading > i {
+  color: #447fca;
+}
+
+.report-project-heading strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #28496e;
+}
+
+.report-project-heading small {
+  display: block;
+  margin-top: 0.3rem;
+  color: #8491a2;
+  font-size: 0.8rem;
+}
+
+.report-project-amounts {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  font-size: 0.83rem;
+  color: #68788c;
+}
+
+.report-project-amounts strong {
+  color: #243b58;
+}
+
+/* DATE GROUPS */
+
+.report-date-container {
+  padding: 0.5rem 1rem 1rem;
+  background: #fbfcfe;
+  border-top: 1px solid #e4eaf1;
+}
+
+.report-date-group {
+  margin-top: 0.8rem;
+  border: 1px solid #e0e6ee;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.report-date-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  background: #edf3fa;
+  color: #315b8d;
+  font-size: 0.88rem;
+}
+
+.report-date-heading i {
+  color: #447fca;
+}
+
+.report-date-heading span {
+  margin-left: auto;
+  color: #718096;
+  font-size: 0.8rem;
+}
+
+/* ARAZ DETAILS TABLE */
+
+.report-entry-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.report-entry-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.report-entry-table th {
+  padding: 0.8rem;
+  text-align: left;
+  background: #f7f9fb;
+  color: #34465b;
+  font-size: 0.83rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e7ed;
+}
+
+.report-entry-table td {
+  padding: 0.8rem;
+  font-size: 0.85rem;
+  color: #506176;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.report-entry-table tbody tr:hover {
+  background: #f5f9ff;
+}
+
+.report-entry-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* PAGINATOR */
+
+.reports-main-table .p-paginator {
+  padding: 0.8rem;
+  border-top: 1px solid #e6eaf0;
+}
+
+/* TABLE EXPANDER */
+
+.reports-main-table .p-row-toggler {
+  color: #447fca;
+}
+
+.reports-main-table .p-row-toggler:hover {
+  background: #eaf2fc;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 992px) {
+  .reports-toolbar {
+    align-items: flex-start;
+  }
+
+  .report-toolbar-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .report-project-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .report-project-amounts {
+    justify-content: flex-start;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .reports-page {
+    padding: 0.5rem;
+  }
+
+  .reports-card .p-card-body {
+    padding: 0.6rem;
+  }
+
+  .reports-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem;
+  }
+
+  .report-toolbar-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .report-toolbar-summary {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .report-toolbar-right {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 0.6rem;
+  }
+
+  .report-toolbar-right .p-calendar,
+  .report-toolbar-right .p-dropdown,
+  .report-search,
+  .report-search input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .report-toolbar-right .p-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .report-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .report-summary-card {
+    padding: 0.85rem;
+  }
+
+  .report-summary-card strong {
+    font-size: 1.15rem;
+  }
+
+  .report-project-container {
+    padding: 0.5rem;
+  }
+
+  .report-project-header {
+    padding: 0.8rem;
+  }
+
+  .report-project-amounts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .report-date-container {
+    padding: 0.5rem;
+  }
+
+  .report-date-heading {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .report-toolbar-right {
+    grid-template-columns: 1fr;
+  }
+
+  .report-toolbar-summary {
+    font-size: 0.78rem;
+  }
+
+  .report-toolbar-left h2 {
+    font-size: 1.1rem;
+  }
+
+  .report-project-heading strong {
+    font-size: 0.88rem;
+  }
+
+  .report-date-heading {
+    font-size: 0.8rem;
+  }
+}
+
+
+/* PROJECT-WISE REPORT TABLE */
+
+.reports-main-table {
+  width: 100%;
+}
+
+.reports-main-table .p-datatable-wrapper {
+  overflow-x: auto;
+}
+
+.reports-main-table .p-datatable-thead > tr > th {
+  background: #f4f7fa;
+  color: #26374a;
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 0.85rem;
+}
+
+.reports-main-table .p-datatable-tbody > tr > td {
+  padding: 0.85rem;
+  white-space: nowrap;
+  vertical-align: middle;
+  max-width: 260px;
+}
+
+.reports-main-table .p-datatable-tbody > tr:hover {
+  background: #f1f6fc;
+}
+
+/* REMARKS COLUMNS */
+
+.reports-main-table .p-datatable-tbody > tr > td:nth-child(9),
+.reports-main-table .p-datatable-tbody > tr > td:nth-child(11),
+.reports-main-table .p-datatable-tbody > tr > td:nth-child(13),
+.reports-main-table .p-datatable-tbody > tr > td:nth-child(15) {
+  white-space: normal;
+  min-width: 200px;
+  max-width: 260px;
+  overflow-wrap: anywhere;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+  .reports-main-table .p-datatable-thead > tr > th,
+  .reports-main-table .p-datatable-tbody > tr > td {
+    padding: 0.65rem;
+    font-size: 0.8rem;
+  }
+}
+
+
+/* INCREASE REPORTS PAGE FONT SIZE */
+
+/* Page heading */
+.report-toolbar-left h2 {
+    font-size: 1.5rem;
+}
+
+/* Summary pills */
+.report-toolbar-summary {
+    font-size: 1.05rem;
+}
+
+.report-toolbar-summary strong {
+    font-size: 1.1rem;
+}
+
+/* Filter controls */
+.reports-page .p-inputtext,
+.reports-page .p-dropdown-label {
+    font-size: 1rem;
+}
+
+.reports-page .p-button {
+    font-size: 1rem;
+}
+
+/* Table headers */
+.reports-main-table .p-datatable-thead > tr > th {
+    font-size: 1rem;
+}
+
+/* Table content */
+.reports-main-table .p-datatable-tbody > tr > td {
+    font-size: 1.50rem;
+}
+
+/* Pagination */
+.reports-main-table .p-paginator {
+    font-size: 0.95rem;
+}
+
+/* Showing projects text */
+.report-table-actions {
+    font-size: 1rem;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .report-toolbar-left h2 {
+        font-size: 1.3rem;
+    }
+
+    .report-toolbar-summary {
+        font-size: 0.95rem;
+    }
+
+    .reports-main-table .p-datatable-thead > tr > th,
+    .reports-main-table .p-datatable-tbody > tr > td {
+        font-size: 0.9rem;
+    }
+}
+
+/* REPORTS PAGE - MOBILE SCROLL FIX */
+
+@media screen and (max-width: 768px) {
+
+  .reports-page {
+    height: auto !important;
+    min-height: 100vh;
+    overflow: visible !important;
+    overflow-x: hidden !important;
+    padding-bottom: 2rem;
+    touch-action: pan-y;
+  }
+
+  .reports-page .reports-card {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .reports-page .p-card-body,
+  .reports-page .p-card-content {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .reports-page .reports-main-table {
+    height: auto !important;
+  }
+
+  .reports-page .reports-main-table .p-datatable-wrapper {
+    max-height: none !important;
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .reports-page .reports-main-table .p-datatable-table-container {
+    max-height: none !important;
+    overflow-y: visible !important;
+  }
+}

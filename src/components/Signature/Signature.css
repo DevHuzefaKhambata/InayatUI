@@ -1,0 +1,322 @@
+.signature-page {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #17365d;
+}
+
+/* =========================
+   ITS ID
+========================= */
+
+.signature-its-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  margin-bottom: 14px;
+}
+
+.signature-its-section label {
+  width: 70px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  color: #17365d;
+  white-space: nowrap;
+}
+
+.signature-its-input {
+  width: 230px;
+  height: 38px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #17365d;
+  font-size: 14px;
+  outline: none;
+}
+
+.signature-its-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+
+/* =========================
+   SIGNATURE TYPE
+========================= */
+
+.signature-form-row {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 10px 20px;
+  margin-bottom: 14px;
+
+  border: 1px solid #d6dfcf;
+  border-radius: 7px;
+}
+
+.signature-form-row label {
+  width: 110px;
+  text-align: right;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #17365d;
+  white-space: nowrap;
+}
+
+.signature-select {
+  width: 240px;
+  height: 38px;
+
+  padding: 8px 12px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #17365d;
+
+  font-size: 14px;
+  outline: none;
+}
+
+.signature-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* Signature Type */
+
+.signature-form-row {
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+
+  border: 1px solid #d5dfd0;
+  border-radius: 7px;
+  background: #ffffff;
+}
+
+.signature-form-row label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #17365d;
+  white-space: nowrap;
+}
+
+.signature-select {
+  width: 240px;
+  height: 38px;
+  padding: 6px 10px;
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #17365d;
+  font-size: 14px;
+  outline: none;
+}
+
+.signature-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* Main Section */
+
+.signature-section {
+  width: 100%;
+  border: 1px solid #d5dfd0;
+  border-radius: 7px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Section Heading */
+
+.section-heading {
+  background: #a3c3cd;
+  padding: 11px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #17365d;
+}
+
+/* Signature Box */
+
+.signature-box {
+  display: flex;
+  width: 100%;
+  min-height: 220px;
+  box-sizing: border-box;
+}
+
+/* Left side */
+
+.signature-title {
+  width: 35%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  box-sizing: border-box;
+
+  font-weight: 700;
+  font-size: 13px;
+  color: #17365d;
+}
+
+/* Right side */
+
+.signature-content {
+  width: 65%;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Preview */
+
+.signature-preview {
+  width: 100%;
+  height: 70px;
+
+  border: 1px solid #d6e0eb;
+  border-radius: 12px;
+  background: #f9fbfd;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #718096;
+  font-size: 13px;
+
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.signature-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Upload */
+
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.upload-section label {
+  font-size: 14px;
+  color: #17365d;
+}
+
+.upload-section input[type="file"] {
+  font-size: 13px;
+  color: #17365d;
+}
+
+/* Save Button */
+
+.signature-save-button {
+  width: 100%;
+  height: 36px;
+
+  border: 1px solid #b6cda3;
+  border-radius: 6px;
+
+  background: #f1f1f4;
+  color: #0b0a0a;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.signature-save-button:hover {
+  background: #e7e7ea;
+}
+
+.signature-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .signature-page {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .signature-its-section {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .signature-its-input {
+    width: 220px;
+  }
+
+  .signature-form-row {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .signature-select {
+    width: 220px;
+  }
+
+  .signature-box {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .signature-title {
+    width: 100%;
+    min-height: 55px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .signature-content {
+    width: 100%;
+  }
+
+  .signature-preview {
+    height: 70px;
+  }
+}
